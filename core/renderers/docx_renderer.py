@@ -11,7 +11,7 @@ from docx import Document
 from docx.document import Document as DocumentClass
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Pt, RGBColor
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from calc.models import CalculationExecutionRecord, CalculationVerificationFailedError
 from renderers.docx_styler import (

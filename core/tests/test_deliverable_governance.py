@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import pytest
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from docx import Document
 
 from renderers.docx_renderer import DocxRenderer
