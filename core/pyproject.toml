@@ -20,7 +20,7 @@ dependencies = [
     "pytesseract>=0.3.10",
     "numpy>=1.26.0",
     "python-docx>=1.1.0",
-    "docxtpl>=0.16.0",
+    "docform>=1.1.0",
     "python-pptx>=0.6.23",
     "openpyxl>=3.1.2",
     "pint>=0.23",
@@ -61,7 +61,7 @@ explicit_package_bases = true
 module = [
     "aiosqlite.*",
     "docx.*",
-    "docxtpl.*",
+    "docform.*",
     "pptx.*",
     "openpyxl.*",
     "jinja2.*",
